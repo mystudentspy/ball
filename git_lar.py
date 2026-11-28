@@ -5,5 +5,5 @@ a =78
 async def hand(msg: types.Message):
     if msg.new_chat_members:
         for i in msg.new_chat_members:
-
+salom = "mustafo"
             
